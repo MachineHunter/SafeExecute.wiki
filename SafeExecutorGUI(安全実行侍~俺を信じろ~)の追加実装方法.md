@@ -16,7 +16,9 @@ SafeExecutorGUIの画面は主に3つのPanelから構成されています．
 
 ウィンドウ上に表示される主なGUIオブジェクトに関してパネルごとに分けて説明します．
 
-### A) panelTargetSelect
+![wiki_GUI](https://user-images.githubusercontent.com/94516176/194234420-e317320b-f235-41a7-9470-848a12a40c91.png)### 
+
+A) panelTargetSelect
 
 - (1) FileSelectTextBox
     - 対象とする実行ファイルのパスを表示します
