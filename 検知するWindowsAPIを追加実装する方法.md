@@ -7,17 +7,19 @@
 - WindowsAPIの詳細については[Microsoftのサイト](https://learn.microsoft.com/ja-jp/windows/win32/apiindex/windows-api-list)等を参考にしてください。
 
 ## 1. WindowsAPIの関数型の定義
-`// 1: WindowsAPIの関数型の定義`というコメントの下部に追加したいWindowsAPIの関数型定義を追加します。
+- `// 1: WindowsAPIの関数型の定義`というコメントの下部に追加したいWindowsAPIの関数型定義を追加します。
 
-Hook後に元のプロセスに戻るため、orig_<WindowsAPI名>の宣言も忘れずにお願いします。
+- Hook後に元のプロセスに戻るため、orig_<WindowsAPI名>の宣言も忘れずにお願いします。
 
 ## 2. フック関数の用意
-`// 2: フック関数の用意（ココに悪性処理検出のロジックを書く）`というコメントの下部にWindowsAPIをフックする関数を追加します。
+- `// 2: フック関数の用意（ココに悪性処理検出のロジックを書く）`というコメントの下部にWindowsAPIをフックする関数を追加します。
 
-関数名は<WIndowsAPI名>_Hookでお願いします。
+- 関数名は<WIndowsAPI名>_Hookでお願いします。
+
+- 関数の最初にPreHook()関数を呼び出すようお願いします。PreHook関数は本ツールのモードが1の時にHookしたWindowsAPIに対して即座にExitProcessを実行し、モードが2の時にそのまま処理を進める関数です。PreHook関数の後にはモードが2の時、すなわちinteractiveモードの時の処理を記述してください。
 
 ## 3. WindowsAPIリストへの追加
-`// 3: フックする全てのWindowsAPIのリスト`というコメントの下部に今回追加実装したWindowsAPIをリストに追加します。
+- `// 3: フックする全てのWindowsAPIのリスト`というコメントの下部に今回追加実装したWindowsAPIをリストに追加します。
 
 ## 検知のテスト
 ### ビルド
