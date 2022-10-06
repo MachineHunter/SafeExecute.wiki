@@ -1,4 +1,4 @@
-(編集中)ここではどのようにcontributeしていくかを説明します。
+ここではどのようにcontributeしていくかを説明します。
 
 ## 注意点
 - masterとは別のブランチを作成して開発をし、プルリクエストを送ってください。
@@ -7,14 +7,17 @@
 - WindowsAPIの詳細については[Microsoftのサイト](https://learn.microsoft.com/ja-jp/windows/win32/apiindex/windows-api-list)等を参考にしてください。
 
 ## 1. WindowsAPIの関数型の定義
-- `// 1: WindowsAPIの関数型の定義`というコメントの下部に追加したいWindowsAPIの関数型定義を追加します。
+`// 1: WindowsAPIの関数型の定義`というコメントの下部に追加したいWindowsAPIの関数型定義を追加します。
 
+Hook後に元のプロセスに戻るため、orig_<WindowsAPI名>の宣言も忘れずにお願いします。
 
 ## 2. フック関数の用意
-- `// 2: フック関数の用意（ココに悪性処理検出のロジックを書く）`というコメントの下部にWindowsAPIをフックする関数を追加します。
+`// 2: フック関数の用意（ココに悪性処理検出のロジックを書く）`というコメントの下部にWindowsAPIをフックする関数を追加します。
+
+関数名は<WIndowsAPI名>_Hookでお願いします。
 
 ## 3. WindowsAPIリストへの追加
-- `// 3: フックする全てのWindowsAPIのリスト`というコメントの下部に今回追加実装したWindowsAPIをリストに追加します。
+`// 3: フックする全てのWindowsAPIのリスト`というコメントの下部に今回追加実装したWindowsAPIをリストに追加します。
 
 ## 検知のテスト
 ### ビルド
