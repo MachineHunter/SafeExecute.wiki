@@ -18,14 +18,14 @@ SafeExecutorGUIの画面は主に3つのPanelから構成されています．
 
 ### A) panelTargetSelect
 
-- 1) FileSelectTextBox
+- (1) FileSelectTextBox
     - 対象とする実行ファイルのパスを表示します
-- 2) ArgTextBox
+- (2) ArgTextBox
     - 対象とする実行ファイルの実行につける引数を入力します
-- 3) FileSelectBtn
+- (3) FileSelectBtn
     - エクスプローラを表示し，対象とする実行ファイルを選択できます
     - 選択したファイルのパスがFileSelectTextBoxに表示されます
-- 4) ExecBtn
+- (4) ExecBtn
     - 背後でSafeExecutor.exeを実行します
     - CUI上の第三引数（対象とする実行ファイル）はFileSelectTextBoxに表示されているパスに対応するためFileSelectTextBoxに表示されている文字列がSafeExecutor.exeに引数として渡されます
     - 実行ボタンを押すと同時に，モード選択により選ばれたモードの番号がmode.txtに，チェックボックスでの選択状況がrules.csvに書き込まれます
@@ -34,7 +34,7 @@ SafeExecutorGUIの画面は主に3つのPanelから構成されています．
 ### B) panelCheckbox
 
 - [モード選択]
-    - 5) comboBox
+    - (5) comboBox
         - 0 : 通常モード
         - 1 : エラー表示モード
         - 2 : インタラクティブモード
