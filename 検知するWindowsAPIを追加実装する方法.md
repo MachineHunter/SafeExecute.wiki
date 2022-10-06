@@ -21,4 +21,6 @@
 ここまでで検知の実装は終了です。[SafeExecute/SafeExecute.sln](https://github.com/MachineHunter/SafeExecute/blob/d40f11a92f0347c8b89b56d7b4de92371e7f179a/SafeExecute/SafeExecute.sln)と[SafeExecutor/SafeExecutor.sln](https://github.com/MachineHunter/SafeExecute/blob/d40f11a92f0347c8b89b56d7b4de92371e7f179a/SafeExecutor/SafeExecutor.sln)をVusualStudioで開き、それぞれビルドしてください。
 
 ### サンプルプログラムの作成
-今回実装したWindowsAPIを使用したテスト用の実行ファイルを作成してください。作成後、TestExcutablesに作成したC++プログラムと実行ファイルを追加してhook.cppと同じタイミングでpushしてください。
+今回実装したWindowsAPIを使用したテスト用の実行ファイルを作成してください。作成後、TestExcutablesに作成したC++プログラムと実行ファイルを追加してhook.cppと同じタイミングでpushしてください。作成した実行ファイルを使用して想定通りのHookがされるかを確かめてください。
+
+注意：本ツールは**64bitのPEファイル**用なので、テスト用実行ファイルは64bitのバイナリである必要があります。そのためコンパイラは**MinGW-w64**を使用してください。
