@@ -46,7 +46,7 @@ SafeExecutorGUIの画面は主に3つのPanelから構成されています．
     - 親チェックボックスがチェックされるとその子チェックボックスは一括でチェックされます
     - 各小チェックボックスでは「表示されている日本語の説明」とそれに対応するWindowsAPIが結びついています
     - 表示される説明文とWindowsAPI名の対応は辞書形式で登録します
-    - ApiDict.hに辞書を登録，MainWindow.hでコードを実装します
+    - [ApiDict.h](https://github.com/MachineHunter/SafeExecute/blob/master/SafeExecutorGUI/ApiDict.h)に辞書を登録，[MainWindow.h](https://github.com/MachineHunter/SafeExecute/blob/master/SafeExecutorGUI/MainWindow.h)でコードを実装します
 
 ### C) panelOutput
 
