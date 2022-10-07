@@ -16,7 +16,7 @@
 
 - 関数名は<WIndowsAPI名>_Hookでお願いします。
 
-- 関数の最初にPreHook()関数を呼び出すようお願いします。PreHook関数は本ツールのモードが1の時にHookしたWindowsAPIに対して即座にExitProcessを実行し、モードが2の時にそのまま処理を進める関数です。PreHook関数の後にはモードが2の時、すなわちinteractiveモードの時の処理を記述してください。
+- 関数の最初にPreHook()関数を呼び出すようお願いします。PreHook関数は本ツールのモードが0または1の時にHookしたWindowsAPIに対して即座に、またはメッセージボックスで検知内容を表示した後に、ExitProcessを実行し、モードが2の時にそのまま処理を進める関数です。PreHook関数の後にはモードが2の時、すなわちinteractiveモードの時の処理を記述してください。
 
 ## 3. WindowsAPIリストへの追加
 - `// 3: フックする全てのWindowsAPIのリスト`というコメントの下部に今回追加実装したWindowsAPIをリストに追加します。
