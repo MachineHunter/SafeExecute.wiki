@@ -31,7 +31,7 @@ SafeExecutorGUIの画面は主に3つのPanelから構成されています．
     - 背後でSafeExecutor.exeを実行します
     - CUI上の第三引数（対象とする実行ファイル）はFileSelectTextBoxに表示されているパスに対応するためFileSelectTextBoxに表示されている文字列がSafeExecutor.exeに引数として渡されます
     - 実行ボタンを押すと同時に，モード選択により選ばれたモードの番号がmode.txtに，チェックボックスでの選択状況がrules.csvに書き込まれます
-    - mode.txtとrules.csvの内容が同時に読み込まれてその条件のもとでSafeExecutor.exeが実行されます
+    - [mode.txt](https://github.com/MachineHunter/SafeExecute/blob/master/rules/mode.txt)と[rules.csv](https://github.com/MachineHunter/SafeExecute/blob/master/rules/rules.csv)の内容が同時に読み込まれてその条件のもとでSafeExecutor.exeが実行されます
 
 ### B) panelCheckbox
 
@@ -40,7 +40,7 @@ SafeExecutorGUIの画面は主に3つのPanelから構成されています．
         - 0 : 通常モード
         - 1 : エラー表示モード
         - 2 : インタラクティブモード
-    - 実行ボタンを押すと同時に選択したモードに対応する番号(0,1,2)がmode.txtに書き込まれます
+    - 実行ボタンを押すと同時に選択したモードに対応する番号(0,1,2)が[mode.txt](https://github.com/MachineHunter/SafeExecute/blob/master/rules/mode.txt)に書き込まれます
 - [実行に制限をかける項目]
     - 制限をかけるwindowsAPIをタイプ別にグルーピングし，親チェックボックスを設けています
     - 親チェックボックスがチェックされるとその子チェックボックスは一括でチェックされます
@@ -60,12 +60,12 @@ SafeExecutorGUIの画面は主に3つのPanelから構成されています．
 ### GUIオブジェクトの新規追加
 
 - テキストボックスやボタンなどのGUIオブジェクトの追加はMainWindow.h[デザイン]でオブジェクトをGUI操作により配置，プロパティを編集することで可能です
-- 設置したGUIオブジェクトに加えられた操作（クリックされた，チェックされた）に対してバックエンドで処理する事柄はMainWindow.hで実装されています
+- 設置したGUIオブジェクトに加えられた操作（クリックされた，チェックされた）に対してバックエンドで処理する事柄は[MainWindow.h](https://github.com/MachineHunter/SafeExecute/blob/master/SafeExecutorGUI/MainWindow.h)で実装されています
 
 ### 実行に制限をかける項目の追加
 
 実行に制限をかける項目は必ず対応するWindowsAPIが存在するため，検知できるWindowsAPIが増えるごとにGUIでも追記する必要があります．
 
-- 各チェックボックスはMainWindow.h[デザイン]で編集可能なGUIオブジェクトではなく，MainWindow.hのコードで記述されています
-- GUIのチェックボックスを作る操作はMainWindow.hのMainWindow(void)内に実装します
+- 各チェックボックスはMainWindow.h[デザイン]で編集可能なGUIオブジェクトではなく，[MainWindow.h](https://github.com/MachineHunter/SafeExecute/blob/master/SafeExecutorGUI/MainWindow.h)のコードで記述されています
+- GUIのチェックボックスを作る操作は[MainWindow.h](https://github.com/MachineHunter/SafeExecute/blob/master/SafeExecutorGUI/MainWindow.h)のMainWindow(void)内に実装します
 - ApiDict.hでチェックボックスに表記する説明文と対応するWindowsAPIを辞書にして登録します
